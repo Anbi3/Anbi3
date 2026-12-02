@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://raw.githubusercontent.com/Anbi3/Anbi3/main/banner(1).svg" alt="Anbi banner" width="100%" />
+<div align="center"> <img src="https://raw.githubusercontent.com/Anbi3/Anbi3/main/banner.svg" alt="Anbi banner" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F5F3FF&center=true&vCenter=true&width=640&lines=Software+Engineer+Intern+%40+Bahwan+CyberTek;B.Tech+CSE+Graduate+%E2%80%A2+Karunya+2026;I+ship+code%2C+learn+fast+and+build+cool+things;Open+to+remote+%26+global+opportunities" alt="Typing SVG" /></a>
 
