@@ -23,8 +23,7 @@
 <p>I'm <b>Anbi</b>, a <b>Software Engineer</b> who turns ideas into working software. I build <b>AI assistants (RAG)</b>, <b>backend APIs</b>, <b>cloud and DevOps pipelines</b> and <b>mobile apps</b>, and I learn by shipping real projects.</p>
 
 <pre>
-$ whoami
-anbi            # software engineer, builder, fast learner
+<img src="https://img.shields.io/badge/-PYTHON-c4b5fd?style=for-the-badge&logo=python&logoColor=7c3aed" alt="Python" />     # software engineer, builder, fast learner
 
 $ cat now.txt
 building  -> RAG-based AI assistants and full-stack projects
