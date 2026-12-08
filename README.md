@@ -5,10 +5,10 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PYTHON-c4b5fd?style=for-the-badge&logo=python&logoColor=7c3aed&labelColor=000000" alt="Python" />
-<img src="https://img.shields.io/badge/JAVA%20%2B%20SPRING%20BOOT-ddd6fe?style=for-the-badge&logo=springboot&logoColor=7c3aed&labelColor=000000" alt="Java Spring Boot" />
-<img src="https://img.shields.io/badge/RAG%20%2B%20LLMS-a78bfa?style=for-the-badge&labelColor=000000" alt="RAG and LLMs" />
-<img src="https://img.shields.io/badge/AZURE%20%2B%20KUBERNETES-f5f3ff?style=for-the-badge&logo=kubernetes&logoColor=7c3aed&labelColor=000000" alt="Azure and Kubernetes" />
+<img src="https://img.shields.io/badge/-PYTHON-c4b5fd?style=for-the-badge&logo=python&logoColor=7c3aed" alt="Python" />
+<img src="https://img.shields.io/badge/-JAVA%20%2B%20SPRING%20BOOT-ddd6fe?style=for-the-badge&logo=springboot&logoColor=7c3aed" alt="Java Spring Boot" />
+<img src="https://img.shields.io/badge/-RAG%20%2B%20LLMS-a78bfa?style=for-the-badge" alt="RAG and LLMs" />
+<img src="https://img.shields.io/badge/-AZURE%20%2B%20KUBERNETES-f5f3ff?style=for-the-badge&logo=kubernetes&logoColor=7c3aed" alt="Azure and Kubernetes" />
 <br/>
 
 <a href="https://www.linkedin.com/in/anbitibinakk/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-f5f3ff?style=for-the-badge&logo=linkedin&logoColor=7c3aed&labelColor=000000" alt="LinkedIn" /></a>
@@ -23,7 +23,8 @@
 <p>I'm <b>Anbi</b>, a <b>Software Engineer</b> who turns ideas into working software. I build <b>AI assistants (RAG)</b>, <b>backend APIs</b>, <b>cloud and DevOps pipelines</b> and <b>mobile apps</b>, and I learn by shipping real projects.</p>
 
 <pre>
-<img src="https://img.shields.io/badge/-PYTHON-c4b5fd?style=for-the-badge&logo=python&logoColor=7c3aed" alt="Python" />     # software engineer, builder, fast learner
+$ whoami
+anbi            # software engineer, builder, fast learner
 
 $ cat now.txt
 building  -> RAG-based AI assistants and full-stack projects
