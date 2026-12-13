@@ -39,11 +39,11 @@ const anbi = {
 > *"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."*  
 > **— Donald Knuth**
 
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <img src="./coding-girl.svg" alt="Girl Coding Late Night" width="100%" />
-    </td>
-  </tr>
+</td>
+<td width="42%" valign="middle" align="center">
+  <img src="./coding-girl.svg" alt="Girl Coding Late Night" width="100%" />
+</td>
+</tr>
 </table>
 
 ---
@@ -89,16 +89,4 @@ const anbi = {
 
 | Project | Description | Tech | Link |
 | :--- | :--- | :--- | :---: |
-| **🔐 Face ID + Blockchain** | Identity verification built for a hackathon combining face recognition with blockchain verification | `Python` `Blockchain` | [Repo →](https://github.com/Anbi3/HHGoa2026-Task3-FaceID-Blockchain) |
-| **🕸️ TraceGraph** | AI-powered investigation and risk intelligence platform built for a graph database hackathon | `AI` `Graph DB` | [Repo →](https://github.com/Anbi3) |
-| **🤖 HR Policy Chatbot** | Retrieval-augmented (RAG) chatbot answering employee questions from HR policy documents | `RAG` `LLM` `Python` | [Repo →](https://github.com/Anbi3/bct-policy-assistant) |
-| **📱 Flutter Learning Series** | Hands-on mobile UI series covering widgets, layouts, `ListView`, forms, and routing | `Flutter` `Dart` | [Repo →](https://github.com/Anbi3?tab=repositories) |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Anbi3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Anbi's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anbi3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
+| **🔐 Face ID + Blockchain** | Identity verification built for a hackathon combining face recognition with blockchain verification | `Python` `Blockchain` | [Repo →]
