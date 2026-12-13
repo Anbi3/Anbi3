@@ -2,23 +2,11 @@
   <img src="./amethyst-banner.svg" alt="Amethyst Banner" width="100%" />
 </div>
 
----
-
-<div align="center">
-
-### 🔗 Connect with me
-
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anbi3)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:your-email@example.com)
-
-</div>
-
----
-
 ### 🎯 About Me
 
-I'm **Anbi**, a Computer Science graduate (**B.Tech CSE, Karunya, 2026**) and a **Software Engineer Intern** at **Bahwan CyberTek**. I turn ideas into working software through hackathons, side projects, and experiments with AI and blockchain.
+<table>
+  <tr>
+    <td width="58%" valign="top">
 
 ```javascript
 const anbi = {
@@ -48,34 +36,54 @@ const anbi = {
 };
 ```
 
+> *"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."*  
+> **— Donald Knuth**
+
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <img src="./coding-banner.svg" alt="Girl Coding Late Night" width="100%" />
+    </td>
+  </tr>
+</table>
+
 ---
+
+### 📫 Connect With Me
 
 <div align="center">
 
-### 🛠️ Technologies
-
-#### Languages & Frameworks
-![Python](https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=3776AB)
-![Dart](https://img.shields.io/badge/DART-111111?style=for-the-badge&logo=dart&logoColor=0175C2)
-![Flutter](https://img.shields.io/badge/FLUTTER-111111?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Java](https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
-
-#### Tools & Platforms
-![Git](https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=FCC624)
-
-#### Core Foundations
-`Data Structures` · `Algorithms` · `OOP` · `Problem Solving` · `REST APIs` · `Databases` · `Graph Databases`
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anbi3)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
+[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 </div>
 
 ---
 
+### 🛠️ Tech Stack
+
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,dart,flutter,java,cpp,html,css,js,git,github,vscode,docker,linux,postman,firebase,postgres&perline=8" alt="Tech Stack Icons" />
+
+<br /><br />
+
+![RAG Systems](https://img.shields.io/badge/RAG_SYSTEMS-6D28D9?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMS-10B981?style=for-the-badge&logo=openai&logoColor=white)
+![Graph Databases](https://img.shields.io/badge/GRAPH_DATABASES-0EA5E9?style=for-the-badge&logo=neo4j&logoColor=white)
+![Blockchain](https://img.shields.io/badge/BLOCKCHAIN-F59E0B?style=for-the-badge&logo=ethereum&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIS-EF4444?style=for-the-badge)
+<br />
+![Data Structures](https://img.shields.io/badge/DATA_STRUCTURES-3B82F6?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/ALGORITHMS-8B5CF6?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-EC4899?style=for-the-badge)
+![System Design](https://img.shields.io/badge/SYSTEM_DESIGN-14B8A6?style=for-the-badge)
+
+</div>
+
+---
 
 ### 🚀 Featured Projects
 
@@ -86,19 +94,11 @@ const anbi = {
 | **🤖 HR Policy Chatbot** | Retrieval-augmented (RAG) chatbot answering employee questions from HR policy documents | `RAG` `LLM` `Python` | [Repo →](https://github.com/Anbi3/bct-policy-assistant) |
 | **📱 Flutter Learning Series** | Hands-on mobile UI series covering widgets, layouts, `ListView`, forms, and routing | `Flutter` `Dart` | [Repo →](https://github.com/Anbi3?tab=repositories) |
 
-</div>
-
 ---
 
+### 📊 GitHub Stats
+
 <div align="center">
-
-### 📊 GitHub Statistics
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Anbi3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Anbi's GitHub Stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anbi3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Anbi3&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Anbi3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Anbi's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anbi3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
