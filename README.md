@@ -41,7 +41,7 @@ const anbi = {
 
 </td>
 <td width="42%" valign="middle" align="center">
-  <img src="./coding-girl(1).svg" alt="Girl Coding Late Night" width="100%" />
+  <img src="./coding-girl.svg" alt="Girl Coding Late Night" width="100%" />
 </td>
 </tr>
 </table>
